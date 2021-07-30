@@ -27,15 +27,14 @@ Site elements: Pages, posts, media, comments
 Design Elements: Site elements, menu, widgets, homepage setting, themes.
 Adding features: Plugins
 General settings: Reading, writing, discussions.
-
 There are two versions:
-1. wordpress.com
-2. wordpress.org
+ wordpress.com
+ wordpress.org
 
 
 4. Advantages of free Wordpress blog?
 User friendly CMS Content Management system
-You can start your blogging journey instantly after creating your account
+You can start your blogging journey instantly after creating your account.
 . Plugins
 . Responsive
 . SEO
