@@ -35,10 +35,10 @@ There are two versions:
 4. Advantages of free Wordpress blog?
 User friendly CMS Content Management system
 You can start your blogging journey instantly after creating your account.
-. Plugins
-. Responsive
-. SEO
-. Customization
+* Plugins
+* Responsive
+* SEO
+* Customization
 
 
 5.Steps to create free website on Wordpress.com?
