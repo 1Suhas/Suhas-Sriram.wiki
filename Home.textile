@@ -28,7 +28,7 @@ Following are Websites which can be created in Wordpress:
 * Adding features: Plugins
 * General settings: Reading, writing, discussions.
 
-. There are two versions:
+*There are two versions:
  * wordpress.com
  * wordpress.org
 
@@ -42,7 +42,7 @@ You can start your blogging journey instantly after creating your account.
 * Customization
 
 
-5.Steps to create free website on Wordpress.com?
+5. Steps to create free website on Wordpress.com?
 * You have to click on www.wordpress.com.
 * Then register yourself by providing valid Email.ID, user name and password.
 * Give a domain name by following the steps below.
