@@ -28,7 +28,7 @@ Following are Websites which can be created in Wordpress:
 * Adding features: Plugins
 * General settings: Reading, writing, discussions.
 
-There are two versions:
+. There are two versions:
  * wordpress.com
  * wordpress.org
 
