@@ -1,0 +1,16 @@
+- You have to click on www.wordpress.com.
+- Then register yourself by providing valid Email.ID, user name and password.
+- Give a domain name by following the steps below.
+- Then to create a free blog decide a name.
+- Follow the site setup list that contain the following.
+- Create a logo.
+- Decide top navigation menu.
+- Plan your home page.
+- Decide the footer menu.
+- Decide sidebar items if needed.
+- Go to wordpress.com and click on get started.
+- Follow steps to create an account and verify your email id.
+- Type your name.
+- Select free plan.
+- Follow steps given in the list.
+- Verify and launch your site.
