@@ -61,6 +61,6 @@ You can start your blogging journey instantly after creating your account.
 * Verify and launch your site.
 
 
-!https://drive.google.com/file/d/1G7RrPmny4IBm2jvV4lhZHhW2Nnc_TKIQ/view!: http://myurl/
-!https://drive.google.com/file/d/1ese8BqWxsLwb8jBzaP-nE-Hd4PYYSYaa/view!: http://myurl/
+!https://drive.google.com/file/d/1G7RrPmny4IBm2jvV4lhZHhW2Nnc_TKIQ/view!:http://myurl/
+!https://drive.google.com/file/d/1ese8BqWxsLwb8jBzaP-nE-Hd4PYYSYaa/view!:http://myurl/
 ![](https://drive.google.com/file/d/1TKbHw8xh1fEi6cF5v0B2_qLy05mr__ZZ/view?usp=drive_open)
