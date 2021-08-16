@@ -2,7 +2,7 @@ Welcome to the Suhas-Sriram wiki!
 
 Help Guide on how a new user can publish their blog on wordpress.com:
 
-. What is Wordpress? 
+. [[What is Wordpress?|#Wordpress]] 
 . What is Wordpress website?
 . What are the elements of Wordpress blog?
 . Advantages of free Wordpress blog?
