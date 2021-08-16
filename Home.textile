@@ -2,11 +2,11 @@ Welcome to the Suhas-Sriram wiki!
 
 Help Guide on how a new user can publish their blog on wordpress.com:
 
-. [[What is Wordpress?|#Wordpress]] 
-. [[What is Wordpress website?|#Wordpress Website]]
-. [[What are the elements of Wordpress blog?|#Elements of Blog]]
-. [[Advantages of free Wordpress blog?|#Advantages of Blog]]
-. [[Steps to create free website on Wordpress.com|#Create Website]]
+. [[What is Wordpress?|#What is Wordpress?]] 
+. [[What is Wordpress website?|#What is Wordpress Website?]]
+. [[What are the elements of Wordpress blog?|#What are Elements of Wordpress Blog?]]
+. [[Advantages of free Wordpress blog|#Advantages of free Wordpress Blog]]
+. [[Steps to create free website on Wordpress.com|#Steps to create free website on Wordpress]]
 
 
 https://drive.google.com/file/d/1G7RrPmny4IBm2jvV4lhZHhW2Nnc_TKIQ/view
