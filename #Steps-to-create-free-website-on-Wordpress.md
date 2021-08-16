@@ -14,3 +14,11 @@
 - Select free plan.
 - Follow steps given in the list.
 - Verify and launch your site.
+
+Refer the following images for more details:
+
+"Creating Wordpress Account":https://drive.google.com/file/d/1G7RrPmny4IBm2jvV4lhZHhW2Nnc_TKIQ/view
+
+"Login Wordpress Account":https://drive.google.com/file/d/1ese8BqWxsLwb8jBzaP-nE-Hd4PYYSYaa/view
+
+"Home page of Wordpress Account":https://drive.google.com/file/d/1TKbHw8xh1fEi6cF5v0B2_qLy05mr__ZZ/view
