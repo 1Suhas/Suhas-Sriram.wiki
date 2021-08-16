@@ -8,59 +8,7 @@ Help Guide on how a new user can publish their blog on wordpress.com:
 . [[Advantages of free Wordpress blog?|#Advantages of Blog]]
 . [[Steps to create free website on Wordpress.com|#Create Website]]
 
-1. What is Wordpress?
-WordPress is originally created as a blog-publishing system but has evolved to support other web content types including more traditional mailing lists and forums, media galleries, membership sites, learning management systems (LMS) and online stores. WordPress is used by 41.4% of the top 10 million websites as of May 2021, WordPress is one of the most popular content management system solutions in use. Wordpress is the popular tool used and is user friendly which can be used by any and 70% of top websites on internet are powered by it. "WordPress is a factory that makes webpages" is a core analogy designed to clarify the functions of WordPress: it stores content and enables a user to create and publish webpages, requiring nothing beyond a domain and a hosting service.
 
-
-2. What is Wordpress website?
-WordPress has a web template system using a template processor. Its architecture is a front controller, routing all requests for non-static URIs to a single PHP file which parses the URI and identifies the target page. This allows support for more human-readable permalinks.  WordPress is web publishing software you can use to create a beautiful website or blog. It just may be the easiest and most flexible blogging and website content management system (CMS) for beginners.Since it was released in 2003, WordPress has become one of the most popular web publishing platforms. And today it powers more 35% of the entire web — everything from hobby blogs to some of the most popular websites online. 
-Following are Websites which can be created in Wordpress:
-1) Blog
-2) E-commerce website
-3) Business website
-4) E-learning websites
-5) Personalized websites
-
-
-3. What are the elements of Wordpress blog?
-* Site elements: Pages, posts, media, comments
-* Design Elements: Site elements, menu, widgets, homepage setting, themes.
-* Adding features: Plugins
-* General settings: Reading, writing, discussions.
-
-*There are two versions:
- * wordpress.com
- * wordpress.org
-
-
-4. Advantages of free Wordpress blog?
-User friendly CMS Content Management system
-You can start your blogging journey instantly after creating your account.
-* Plugins
-* Responsive
-* SEO
-* Customization
-
-
-5. Steps to create free website on Wordpress.com?
-* You have to click on www.wordpress.com.
-* Then register yourself by providing valid Email.ID, user name and password.
-* Give a domain name by following the steps below.
-* Then to create a free blog decide a name.
-* Follow the site setup list that contain the following.
-* Create a logo.
-* Decide top navigation menu.
-* Plan your home page.
-* decide the footer menu.
-* Decide sidebar items if needed.
-* Go to wordpress.com and click on get started. 
-* Follow steps to create an account and verify your email id.
-* Type your name.
-*  Select free plan.
-* follow steps given in the list.
-* Verify and launch your site.
-
-
-!https://drive.google.com/file/d/1G7RrPmny4IBm2jvV4lhZHhW2Nnc_TKIQ/view!:http://myurl/
-!https://drive.google.com/file/d/1ese8BqWxsLwb8jBzaP-nE-Hd4PYYSYaa/view!:http://myurl/
+- https://drive.google.com/file/d/1G7RrPmny4IBm2jvV4lhZHhW2Nnc_TKIQ/view
+- https://drive.google.com/file/d/1ese8BqWxsLwb8jBzaP-nE-Hd4PYYSYaa/view
 ![](https://drive.google.com/file/d/1TKbHw8xh1fEi6cF5v0B2_qLy05mr__ZZ/view?usp=drive_open)
